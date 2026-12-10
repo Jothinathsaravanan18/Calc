@@ -189,6 +189,7 @@ buttons.forEach((button) => {
 ```
 
 ## OUTPUT:
-
+![alt text](<Screenshot (36).png>)
+![alt text](<Screenshot (37).png>)
 ## RESULT:
 The program for designing a standard calculator using HTML, CSS and JavaScript is executed successfully.
